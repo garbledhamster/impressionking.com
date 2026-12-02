@@ -1075,16 +1075,62 @@
           "ImpressionChallenge"
         ]
       }
+    },
+    {
+      "id": "7714426546865327391",
+      "title": "These are some fun little photos that I created. After I got my hair braided today.",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "These are some fun little photos that I created. After I got my hair braided today.",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7714426546865327391",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-02",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": []
+      }
+    },
+    {
+      "id": "7714207924834274590",
+      "title": "SiriVoiceImpression",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "​#SiriVoiceImpression ​#VoiceActorLife ​#PodcastClips ​#AnimatedVoices ​#HeySiri",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7714207924834274590",
+      "media_kind": "voice",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-02",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "SiriVoiceImpression",
+          "VoiceActorLife",
+          "PodcastClips",
+          "AnimatedVoices",
+          "HeySiri"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-11-25",
+  "last_checked": "2026-12-02",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-11-25"
+    "last_checked": "2026-12-02"
   }
 }
