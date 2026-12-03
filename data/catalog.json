@@ -1121,16 +1121,42 @@
           "HeySiri"
         ]
       }
+    },
+    {
+      "id": "7714830755318336798",
+      "title": "duet",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "#duet with @𝖘𝖙𝖔𝖗𝖒𝖎 𝖜𝖊𝖆𝖙𝖍𝖊𝖗 ⚡ #Producer   RapChallenge ​#OpenVerseChallenge ​#DuetThis ​#RapToThisBeat ​",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7714830755318336798",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-03",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "duet",
+          "Producer",
+          "OpenVerseChallenge",
+          "DuetThis",
+          "RapToThisBeat"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-03"
   }
 }

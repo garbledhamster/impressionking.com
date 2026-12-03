@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-02T09:01:54.270517+00:00",
+  "retrieved_at": "2026-12-03T13:28:00.656700+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -12,12 +12,20 @@
       "playCount": 761
     },
     {
+      "id": "7714830755318336798",
+      "desc": "#duet with @𝖘𝖙𝖔𝖗𝖒𝖎 𝖜𝖊𝖆𝖙𝖍𝖊𝖗 ⚡ #Producer   RapChallenge ​#OpenVerseChallenge ​#DuetThis ​#RapToThisBeat ​",
+      "authorUniqueId": "impressionking30",
+      "height": 720,
+      "width": 804,
+      "playCount": 41
+    },
+    {
       "id": "7714426546865327391",
       "desc": "These are some fun little photos that I created. After I got my hair braided today.",
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 58
+      "playCount": 77
     },
     {
       "id": "7714207924834274590",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 102
+      "playCount": 109
     },
     {
       "id": "7711871116024827166",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 140
+      "playCount": 143
     },
     {
       "id": "7710422350210157855",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 175
+      "playCount": 176
     },
     {
       "id": "7710418790684577054",
@@ -49,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 124
+      "playCount": 126
     },
     {
       "id": "7710314217823358238",
@@ -57,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 65
+      "playCount": 66
     },
     {
       "id": "7710313107876236574",
@@ -65,7 +73,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 66
+      "playCount": 68
     },
     {
       "id": "7710050705729539359",
@@ -73,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 59
+      "playCount": 60
     },
     {
       "id": "7710050461407104287",
@@ -81,15 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 54
-    },
-    {
-      "id": "7710049524605078815",
-      "desc": "#StreetFighter6\n\n​#SF6Guile\n\n​#FGC\n\n​#TikTokGaming\n\n​#GamingHighlights\n\n",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 36
+      "playCount": 55
     }
   ]
 }
