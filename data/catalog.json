@@ -1147,16 +1147,41 @@
           "RapToThisBeat"
         ]
       }
+    },
+    {
+      "id": "7715122210884635934",
+      "title": "SecretSquirrel",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "SecretSquirrel ​#VoiceImpressions ​#CartoonVoices ​#HannaBarbera ​#VoiceActing",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7715122210884635934",
+      "media_kind": "voice",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-04",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "VoiceImpressions",
+          "CartoonVoices",
+          "HannaBarbera",
+          "VoiceActing"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-04",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   }
 }
