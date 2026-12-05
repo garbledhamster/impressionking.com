@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-04T19:43:52.759809+00:00",
+  "retrieved_at": "2026-12-05T19:15:03.785509+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -12,12 +12,20 @@
       "playCount": 762
     },
     {
+      "id": "7715740207433125151",
+      "desc": "HappyBirthday ​#BirthdayVibes ​#AnotherTripAroundTheSun ​#BirthdayCelebration ​#CheersToAnotherYear",
+      "authorUniqueId": "impressionking30",
+      "height": 0,
+      "width": 0,
+      "playCount": 87
+    },
+    {
       "id": "7715122210884635934",
       "desc": "SecretSquirrel ​#VoiceImpressions ​#CartoonVoices ​#HannaBarbera ​#VoiceActing",
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 94
+      "playCount": 104
     },
     {
       "id": "7714830755318336798",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 804,
-      "playCount": 60
+      "playCount": 62
     },
     {
       "id": "7714426546865327391",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 85
+      "playCount": 89
     },
     {
       "id": "7714207924834274590",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 113
+      "playCount": 115
     },
     {
       "id": "7711871116024827166",
@@ -49,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 144
+      "playCount": 145
     },
     {
       "id": "7710422350210157855",
@@ -57,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 178
+      "playCount": 179
     },
     {
       "id": "7710418790684577054",
@@ -73,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 67
+      "playCount": 71
     },
     {
       "id": "7710313107876236574",
@@ -81,15 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 68
-    },
-    {
-      "id": "7710050705729539359",
-      "desc": "#StreetFighter6\n\n​#SF6Guile\n\n​#FGC\n\n​#TikTokGaming\n\n​#GamingHighlights\n\n",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 60
+      "playCount": 71
     }
   ]
 }
