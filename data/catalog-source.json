@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-05T19:15:03.785509+00:00",
+  "retrieved_at": "2026-12-08T00:31:45.830368+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -9,7 +9,15 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 762
+      "playCount": 765
+    },
+    {
+      "id": "7716593039581498654",
+      "desc": "FGC ​#FightingGames ​#FightingGameCommunity ​#FGCForLife ​#FightersAreMyPassion",
+      "authorUniqueId": "impressionking30",
+      "height": 0,
+      "width": 0,
+      "playCount": 81
     },
     {
       "id": "7715740207433125151",
@@ -17,7 +25,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 87
+      "playCount": 176
     },
     {
       "id": "7715122210884635934",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 104
+      "playCount": 125
     },
     {
       "id": "7714830755318336798",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 804,
-      "playCount": 62
+      "playCount": 71
     },
     {
       "id": "7714426546865327391",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 89
+      "playCount": 94
     },
     {
       "id": "7714207924834274590",
@@ -49,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 115
+      "playCount": 117
     },
     {
       "id": "7711871116024827166",
@@ -57,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 145
+      "playCount": 146
     },
     {
       "id": "7710422350210157855",
@@ -65,7 +73,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 179
+      "playCount": 252
     },
     {
       "id": "7710418790684577054",
@@ -73,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 128
+      "playCount": 133
     },
     {
       "id": "7710314217823358238",
@@ -81,15 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 71
-    },
-    {
-      "id": "7710313107876236574",
-      "desc": "​#StreetFighter6\n\n​#SF6\n\n​#CViper\n\n​#CrimsonViper\n\n​#SF6Ranked\n\n​Would you like a few video\n\n",
-      "authorUniqueId": "impressionking30",
-      "height": 720,
-      "width": 1280,
-      "playCount": 71
+      "playCount": 74
     }
   ]
 }
