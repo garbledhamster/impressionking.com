@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-08T00:31:45.830368+00:00",
+  "retrieved_at": "2026-12-08T22:24:38.327738+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -12,12 +12,20 @@
       "playCount": 765
     },
     {
+      "id": "7717055866704301342",
+      "desc": "CaliforniaSoul #MarlenaShaw #SoulGroove #FeelGoodDance #VintageVibes",
+      "authorUniqueId": "impressionking30",
+      "height": 1280,
+      "width": 720,
+      "playCount": 4
+    },
+    {
       "id": "7716593039581498654",
       "desc": "FGC ​#FightingGames ​#FightingGameCommunity ​#FGCForLife ​#FightersAreMyPassion",
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 81
+      "playCount": 111
     },
     {
       "id": "7715740207433125151",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 176
+      "playCount": 189
     },
     {
       "id": "7715122210884635934",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 125
+      "playCount": 126
     },
     {
       "id": "7714830755318336798",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 804,
-      "playCount": 71
+      "playCount": 72
     },
     {
       "id": "7714426546865327391",
@@ -49,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 94
+      "playCount": 95
     },
     {
       "id": "7714207924834274590",
@@ -65,7 +73,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 146
+      "playCount": 147
     },
     {
       "id": "7710422350210157855",
@@ -73,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 252
+      "playCount": 253
     },
     {
       "id": "7710418790684577054",
@@ -81,15 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 133
-    },
-    {
-      "id": "7710314217823358238",
-      "desc": "​#StreetFighter6\n\n​#SF6\n\n​#CViper\n\n​#CrimsonViper\n\n​#SF6Ranked\n\n​Would you like a few video\n\n",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 74
+      "playCount": 134
     }
   ]
 }
