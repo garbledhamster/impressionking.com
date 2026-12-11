@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-08T22:24:38.327738+00:00",
+  "retrieved_at": "2026-12-11T04:24:37.887657+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -9,7 +9,15 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 765
+      "playCount": 766
+    },
+    {
+      "id": "7717798648385391903",
+      "desc": "MojoJojo ​#PowerpuffGirls  ​#90scartoonssociety  ​#VoiceActing  ​#90sCartoons ",
+      "authorUniqueId": "impressionking30",
+      "height": 1280,
+      "width": 720,
+      "playCount": 85
     },
     {
       "id": "7717055866704301342",
@@ -17,7 +25,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 4
+      "playCount": 137
     },
     {
       "id": "7716593039581498654",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 111
+      "playCount": 126
     },
     {
       "id": "7715740207433125151",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 189
+      "playCount": 205
     },
     {
       "id": "7715122210884635934",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 126
+      "playCount": 133
     },
     {
       "id": "7714830755318336798",
@@ -49,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 804,
-      "playCount": 72
+      "playCount": 77
     },
     {
       "id": "7714426546865327391",
@@ -57,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 95
+      "playCount": 102
     },
     {
       "id": "7714207924834274590",
@@ -65,7 +73,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 117
+      "playCount": 120
     },
     {
       "id": "7711871116024827166",
@@ -73,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 147
+      "playCount": 149
     },
     {
       "id": "7710422350210157855",
@@ -81,15 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 253
-    },
-    {
-      "id": "7710418790684577054",
-      "desc": "Beetlejuice #VoiceImpression #VoiceActing #BeetlejuiceImpression #ItsShowtime",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 134
+      "playCount": 256
     }
   ]
 }
