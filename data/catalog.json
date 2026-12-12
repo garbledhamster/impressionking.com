@@ -1272,16 +1272,68 @@
           "90sCartoons"
         ]
       }
+    },
+    {
+      "id": "7718214724093005070",
+      "title": "My first rage quit with Yasmine! 🎮🔥",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "My first rage quit with Yasmine! 🎮🔥 #StreetFighter6 #SF6 #RageQuit #FightingGames #FGC",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7718214724093005070",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-11",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "StreetFighter6",
+          "SF6",
+          "RageQuit",
+          "FightingGames",
+          "FGC"
+        ]
+      }
+    },
+    {
+      "id": "7718211891620744462",
+      "title": "Cammy ranked highlights! Which fight was your favorite? 🥊",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Cammy ranked highlights! Which fight was your favorite? 🥊 #StreetFighter6 #Cammy #SF6 #FightingGames #FGC",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7718211891620744462",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-11",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "StreetFighter6",
+          "Cammy",
+          "SF6",
+          "FightingGames",
+          "FGC"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-10",
+  "last_checked": "2026-12-11",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-11"
   }
 }

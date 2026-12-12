@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-11T04:24:37.887657+00:00",
+  "retrieved_at": "2026-12-12T04:12:35.252757+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -9,7 +9,23 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 766
+      "playCount": 767
+    },
+    {
+      "id": "7718214724093005070",
+      "desc": "My first rage quit with Yasmine! 🎮🔥 #StreetFighter6 #SF6 #RageQuit #FightingGames #FGC",
+      "authorUniqueId": "impressionking30",
+      "height": 720,
+      "width": 1280,
+      "playCount": 25
+    },
+    {
+      "id": "7718211891620744462",
+      "desc": "Cammy ranked highlights! Which fight was your favorite? 🥊 #StreetFighter6 #Cammy #SF6 #FightingGames #FGC",
+      "authorUniqueId": "impressionking30",
+      "height": 1280,
+      "width": 720,
+      "playCount": 10
     },
     {
       "id": "7717798648385391903",
@@ -17,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 85
+      "playCount": 103
     },
     {
       "id": "7717055866704301342",
@@ -25,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 137
+      "playCount": 142
     },
     {
       "id": "7716593039581498654",
@@ -33,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 126
+      "playCount": 127
     },
     {
       "id": "7715740207433125151",
@@ -41,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 205
+      "playCount": 210
     },
     {
       "id": "7715122210884635934",
@@ -57,7 +73,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 804,
-      "playCount": 77
+      "playCount": 79
     },
     {
       "id": "7714426546865327391",
@@ -65,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 0,
       "width": 0,
-      "playCount": 102
+      "playCount": 103
     },
     {
       "id": "7714207924834274590",
@@ -73,23 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 120
-    },
-    {
-      "id": "7711871116024827166",
-      "desc": "VoiceActing #TheLionKing #VoiceImpression #ScarVsSimba #ImpressionChallenge",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 149
-    },
-    {
-      "id": "7710422350210157855",
-      "desc": "#ShaggyImpression ​#ScoobyDoo ​#VoiceActing ​#ShaggyVoice ​#VoiceImpression",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 256
+      "playCount": 121
     }
   ]
 }
