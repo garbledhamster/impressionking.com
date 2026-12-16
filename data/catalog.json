@@ -1480,16 +1480,94 @@
           "StreetFighter"
         ]
       }
+    },
+    {
+      "id": "7719961590748990734",
+      "title": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Episode 3: Busta, N.O.R.E., Omar Epps & Xzibit get these jokes!",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Episode 3: Busta, N.O.R.E., Omar Epps & Xzibit get these jokes! #DefJamFightForNY #GamingComedy #VideoGameParody #RetroGaming #ImpressionKing",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7719961590748990734",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-16",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "DefJamFightForNY",
+          "GamingComedy",
+          "VideoGameParody",
+          "RetroGaming",
+          "ImpressionKing"
+        ]
+      }
+    },
+    {
+      "id": "7719940768596643086",
+      "title": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Ice-T vs Method Man | Episode 2",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Ice-T vs Method Man | Episode 2 #DefJamFightForNY #IceT #MethodMan #GamingComedy #RetroGaming",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7719940768596643086",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-16",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "DefJamFightForNY",
+          "IceT",
+          "MethodMan",
+          "GamingComedy",
+          "RetroGaming"
+        ]
+      }
+    },
+    {
+      "id": "7719932627012046093",
+      "title": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Method Man vs Redman | Episode 1",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Def Jam: Roast for NY — Nobody Is Safe! 😂 Method Man vs Redman | Episode 1 #DefJamFightForNY #GamingComedy #VideoGameParody #RetroGaming #ImpressionKing",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7719932627012046093",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-16",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "DefJamFightForNY",
+          "GamingComedy",
+          "VideoGameParody",
+          "RetroGaming",
+          "ImpressionKing"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-16",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-16"
   }
 }
