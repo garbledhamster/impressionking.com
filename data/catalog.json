@@ -2130,16 +2130,40 @@
           "CartoonParody"
         ]
       }
+    },
+    {
+      "id": "7722204216017702174",
+      "title": "StreetFighter6",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "StreetFighter6\n\n​#SF6\n\n​#RankedGrind\n\n​#FGC\n\n",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7722204216017702174",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-23",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "SF6",
+          "RankedGrind",
+          "FGC"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-21",
+  "last_checked": "2026-12-23",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-23"
   }
 }
