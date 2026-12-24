@@ -2154,16 +2154,68 @@
           "FGC"
         ]
       }
+    },
+    {
+      "id": "7722625523590925598",
+      "title": "StreetFighterII",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "​#StreetFighterII\n\n​#SNES\n\n​#RetroGaming\n\n​#16BitGaming\n\n​#FightingGames\n\n",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7722625523590925598",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-24",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "StreetFighterII",
+          "SNES",
+          "RetroGaming",
+          "16BitGaming",
+          "FightingGames"
+        ]
+      }
+    },
+    {
+      "id": "7722625328463498526",
+      "title": "StreetFighterII",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "​#StreetFighterII\n\n​#SNES\n\n​#RetroGaming\n\n​#16BitGaming\n\n​#FightingGames\n\n",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7722625328463498526",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-24",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "StreetFighterII",
+          "SNES",
+          "RetroGaming",
+          "16BitGaming",
+          "FightingGames"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 11,
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-24"
   }
 }

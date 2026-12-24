@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-23T17:54:13.255736+00:00",
+  "retrieved_at": "2026-12-24T17:45:15.986837+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -9,7 +9,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 85
+      "playCount": 93
     },
     {
       "id": "7529405682316021022",
@@ -17,7 +17,23 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 774
+      "playCount": 775
+    },
+    {
+      "id": "7722625523590925598",
+      "desc": "​#StreetFighterII\n\n​#SNES\n\n​#RetroGaming\n\n​#16BitGaming\n\n​#FightingGames\n\n",
+      "authorUniqueId": "impressionking30",
+      "height": 720,
+      "width": 1280,
+      "playCount": 79
+    },
+    {
+      "id": "7722625328463498526",
+      "desc": "​#StreetFighterII\n\n​#SNES\n\n​#RetroGaming\n\n​#16BitGaming\n\n​#FightingGames\n\n",
+      "authorUniqueId": "impressionking30",
+      "height": 720,
+      "width": 1280,
+      "playCount": 94
     },
     {
       "id": "7722204216017702174",
@@ -25,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 63
+      "playCount": 76
     },
     {
       "id": "7721790027755310350",
@@ -33,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 35
+      "playCount": 38
     },
     {
       "id": "7721711729767468302",
@@ -41,7 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 26
+      "playCount": 28
     },
     {
       "id": "7721580608522128653",
@@ -49,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 76
+      "playCount": 87
     },
     {
       "id": "7721570781729197325",
@@ -65,7 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 91
+      "playCount": 93
     },
     {
       "id": "7721141628571749645",
@@ -73,23 +89,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 45
-    },
-    {
-      "id": "7720813642458975502",
-      "desc": "The hallway roast battle got OUT OF HAND! 😂🔥 Parody with AI voices and strong language. Original clip: @plant_glyphs420  #TheOblongs #CartoonParody #RoastBattle #FunnyDubs #AdultAnimation",
-      "authorUniqueId": "impressionking30",
-      "height": 1024,
-      "width": 576,
-      "playCount": 74
-    },
-    {
-      "id": "7720785103038860558",
-      "desc": "Velma wants Shaggy, but Scooby is NOT having it! 😂 Parody with AI voices and strong language. Original clip: @scooterdoodles64  #ScoobyDoo #Shaggy #Velma #CartoonParody #FunnyDubs",
-      "authorUniqueId": "impressionking30",
-      "height": 1024,
-      "width": 576,
-      "playCount": 73
+      "playCount": 51
     }
   ]
 }
