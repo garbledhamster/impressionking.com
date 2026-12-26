@@ -2206,16 +2206,42 @@
           "FightingGames"
         ]
       }
+    },
+    {
+      "id": "7723425508528049422",
+      "title": "MerryChristmas",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "#MerryChristmas #Christmas2026 #ChristmasJoy #HolidayVibes #ImpressionKing30",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7723425508528049422",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2026-12-26",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "MerryChristmas",
+          "Christmas2026",
+          "ChristmasJoy",
+          "HolidayVibes",
+          "ImpressionKing30"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-26",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
-    "returned_posts": 11,
-    "last_checked": "2026-12-24"
+    "returned_posts": 10,
+    "last_checked": "2026-12-26"
   }
 }

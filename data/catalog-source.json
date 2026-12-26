@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.tiktok.com/embed/@impressionking30",
-  "retrieved_at": "2026-12-24T17:45:15.986837+00:00",
+  "retrieved_at": "2026-12-26T16:51:56.788601+00:00",
   "coverage": "public widget recent window; not full account history",
   "videos": [
     {
@@ -9,7 +9,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 93
+      "playCount": 102
     },
     {
       "id": "7529405682316021022",
@@ -17,7 +17,15 @@
       "authorUniqueId": "impressionking30",
       "height": 1024,
       "width": 576,
-      "playCount": 775
+      "playCount": 776
+    },
+    {
+      "id": "7723425508528049422",
+      "desc": "#MerryChristmas #Christmas2026 #ChristmasJoy #HolidayVibes #ImpressionKing30",
+      "authorUniqueId": "impressionking30",
+      "height": 0,
+      "width": 0,
+      "playCount": 32
     },
     {
       "id": "7722625523590925598",
@@ -25,7 +33,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 79
+      "playCount": 99
     },
     {
       "id": "7722625328463498526",
@@ -33,7 +41,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 94
+      "playCount": 109
     },
     {
       "id": "7722204216017702174",
@@ -41,7 +49,7 @@
       "authorUniqueId": "impressionking30",
       "height": 720,
       "width": 1280,
-      "playCount": 76
+      "playCount": 82
     },
     {
       "id": "7721790027755310350",
@@ -49,15 +57,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 38
-    },
-    {
-      "id": "7721711729767468302",
-      "desc": "Android 21 goes Majin and roasts Perfect Cell! 😂🔥 Episode 3 of Roast Lab. Uncensored Dragon Ball parody with AI voices. #Android21 #PerfectCell #DragonBall #RoastBattle #AnimeParody",
-      "authorUniqueId": "impressionking30",
-      "height": 1280,
-      "width": 720,
-      "playCount": 28
+      "playCount": 45
     },
     {
       "id": "7721580608522128653",
@@ -65,7 +65,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 87
+      "playCount": 12400
     },
     {
       "id": "7721570781729197325",
@@ -81,15 +81,7 @@
       "authorUniqueId": "impressionking30",
       "height": 1280,
       "width": 720,
-      "playCount": 93
-    },
-    {
-      "id": "7721141628571749645",
-      "desc": "Android 21 has HAD IT with Frieza and Cell! 😂 Original clip: @gon.bee #Android21 #DragonBallFighterZ #DragonBallParody #AnimeComedy #VoiceOver",
-      "authorUniqueId": "impressionking30",
-      "height": 1024,
-      "width": 576,
-      "playCount": 51
+      "playCount": 95
     }
   ]
 }
