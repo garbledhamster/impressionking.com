@@ -2802,16 +2802,94 @@
           "RoastBattle"
         ]
       }
+    },
+    {
+      "id": "7725646643072175373",
+      "title": "Kaiba is back and roasting Merrick right back! 😂🔥 Who won the Shadow Game rematch? Uncensored AI parody.",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Kaiba is back and roasting Merrick right back! 😂🔥 Who won the Shadow Game rematch? Uncensored AI parody. #YuGiOh #DuelLinks #YamiMarik #SetoKaiba #AnimeParody",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7725646643072175373",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2027-01-01",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "YuGiOh",
+          "DuelLinks",
+          "YamiMarik",
+          "SetoKaiba",
+          "AnimeParody"
+        ]
+      }
+    },
+    {
+      "id": "7725603289932238094",
+      "title": "Yami Merrick and Yugi roast each other in Episode 2! 😂🔥 Who won the Shadow Game? Uncensored AI parody.",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "Yami Merrick and Yugi roast each other in Episode 2! 😂🔥 Who won the Shadow Game? Uncensored AI parody. #YuGiOh #DuelLinks #YamiMarik #YamiYugi #AnimeParody",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7725603289932238094",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2027-01-01",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "YuGiOh",
+          "DuelLinks",
+          "YamiMarik",
+          "YamiYugi",
+          "AnimeParody"
+        ]
+      }
+    },
+    {
+      "id": "7725578967821896973",
+      "title": "andriid21",
+      "character": "",
+      "franchise": "",
+      "categories": [
+        "Uncategorized"
+      ],
+      "description": "#andriid21 #roastlab #animeparody #cantina #animecomedy ",
+      "thumbnail_url": null,
+      "duration": null,
+      "source_url": "https://www.tiktok.com/@impressionking30/video/7725578967821896973",
+      "media_kind": "unknown",
+      "provenance": {
+        "source": "https://www.tiktok.com/embed/@impressionking30",
+        "checked": "2027-01-01",
+        "classification": "caption-keywords-v1",
+        "classification_evidence": [
+          "andriid21",
+          "roastlab",
+          "animeparody",
+          "cantina",
+          "animecomedy"
+        ]
+      }
     }
   ],
   "curation": "mixed",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-01",
   "complete_repertoire": false,
   "collection": {
     "source": "https://www.tiktok.com/embed/@impressionking30",
     "method": "public-creator-widget",
     "coverage": "recent-window-plus-retained-posts",
     "returned_posts": 12,
-    "last_checked": "2026-12-31"
+    "last_checked": "2027-01-01"
   }
 }
